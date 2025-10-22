@@ -1,0 +1,4 @@
+
+from core.recipe import Recipe
+def get_recipe():
+    return Recipe(name="Béton", machine="Constructeur", output_item="Béton", output_rate_per_min=15.0, inputs_per_min={"Calcaire": 45.0})
